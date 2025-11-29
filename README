@@ -1,4 +1,4 @@
-# 📱 Proyecto Final – Aplicación Móvil Flutter + Backend Node.js (API REST + SQLite)
+# Proyecto Final – Aplicación Móvil Flutter + Backend Node.js (API REST + SQLite)
 
 Este repositorio contiene el desarrollo completo de una aplicación móvil creada en **Flutter**, conectada a un backend desarrollado en **Node.js + Express**, con persistencia de datos utilizando **SQLite**.  
 La aplicación permite registrar usuarios, iniciar sesión, visualizar un perfil y **subir una imagen capturada desde la cámara o seleccionada desde la galería**.
